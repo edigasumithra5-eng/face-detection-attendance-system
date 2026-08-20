@@ -1,0 +1,36 @@
+==========================================
+     FACE DETECTION ATTENDANCE SYSTEM
+==========================================
+
+Time=0  | Face=0 | Student ID=0 | Attendance Marked=0 | Total Attendance=0
+
+Time=20 | Face=1 | Student ID=1 | Attendance Marked=1 | Total Attendance=1
+
+Time=30 | Face=0 | Student ID=1 | Attendance Marked=0 | Total Attendance=1
+
+Time=40 | Face=1 | Student ID=2 | Attendance Marked=1 | Total Attendance=2
+
+Time=50 | Face=0 | Student ID=2 | Attendance Marked=0 | Total Attendance=2
+
+Time=60 | Face=1 | Student ID=3 | Attendance Marked=1 | Total Attendance=3
+
+Time=70 | Face=0 | Student ID=3 | Attendance Marked=0 | Total Attendance=3
+
+Time=80 | Face=1 | Student ID=2 | Attendance Marked=0 | Total Attendance=3
+
+Time=90 | Face=0 | Student ID=2 | Attendance Marked=0 | Total Attendance=3
+
+Time=100 | Face=1 | Student ID=4 | Attendance Marked=1 | Total Attendance=4
+
+Time=110 | Face=0 | Student ID=4 | Attendance Marked=0 | Total Attendance=4
+
+------------------------------------------
+       FINAL ATTENDANCE RESULT
+------------------------------------------
+Total Students Present = 4
+TEST PASSED
+------------------------------------------
+
+==========================================
+       SIMULATION COMPLETED
+==========================================
